@@ -1,0 +1,525 @@
+  export const containerGroups = [
+  {
+    id: 1,
+    visualizations: [
+      'https://public.tableau.com/views/RegionalSampleWorkbook/Storms',
+      'https://public.tableau.com/views/RegionalSampleWorkbook/College',
+      'https://public.tableau.com/views/FraudReports/FraudFacts?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/FraudandIDTheftMaps/AllReportsbyState?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Refunds_15797958402020/RefundsbyCase?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/users',
+      'https://jsonplaceholder.typicode.com/posts'
+    ]
+  },
+  {
+    id: 2,
+    visualizations: [
+      'https://public.tableau.com/views/RegionalSampleWorkbook/Obesity',
+      'https://public.tableau.com/views/RegionalSampleWorkbook/Stocks',
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/DoNotCall/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ],
+     agGridApis:[
+      'https://jsonplaceholder.typicode.com/posts'
+     ]
+  },
+  {
+    id: 3,
+    visualizations: [
+      'https://public.tableau.com/shared/734RXWNKZ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/CallCenterDashboard_17482539625320/CHANNEL?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/32NCKT89G?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/posts'
+     ]
+  },
+  {
+    id: 4,
+    visualizations:[
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/posts',
+     ]
+  },
+  {
+    id: 5,
+    visualizations:[
+      'https://public.tableau.com/views/SpendAnalyticsDashboard_16667357420150/ExecutiveSummary?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SalesFunnelDashboard_16570254084520/SalesPipelineDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/InternationalReports/TopCountries?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 6,
+    visualizations:[
+      'https://public.tableau.com/views/RFMAnalysis-CustomerSegmentation/Segmentation?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/RFMCUSTOMERSEGMENTATION/RFMsegmentation?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/KPW7QW28P?:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 7,
+    visualizations:[
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 8,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },{
+    id: 9,
+    visualizations :[
+      'https://public.tableau.com/views/IraninansProjectilesAcrosstheMap/IraninasProjectiles?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/WebTrafficDashboardRedesign/Cockpit?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+    ]
+  },{
+    id: 10,
+    visualizations :[
+      'https://public.tableau.com/views/IraninansProjectilesAcrosstheMap/IraninasProjectiles?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/WebTrafficDashboardRedesign/Cockpit?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+    ]
+  },
+  {
+    id: 11,
+    visualizations :[
+      'https://public.tableau.com/views/IraninansProjectilesAcrosstheMap/IraninasProjectiles?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/RWFD-TwitterDashboard/TwitterDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/citizeenservicerequests/main?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+    ]
+  },
+  {
+    id: 12,
+    visualizations :[
+      'https://public.tableau.com/views/IraninansProjectilesAcrosstheMap/IraninasProjectiles?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/RWFD-TwitterDashboard/TwitterDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/citizeenservicerequests/main?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/HRMetricsDashboard-RWFD/HRMetricsOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/OnlineRetaildashboard/sales?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 13,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+   {
+    id: 14,
+    visualizations:[
+      'https://public.tableau.com/views/SpendAnalyticsDashboard_16667357420150/ExecutiveSummary?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SalesFunnelDashboard_16570254084520/SalesPipelineDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/InternationalReports/TopCountries?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+{
+    id: 15,
+    visualizations: [
+      'https://public.tableau.com/views/RegionalSampleWorkbook/Storms',
+      'https://public.tableau.com/views/RegionalSampleWorkbook/College',
+      'https://public.tableau.com/views/FraudReports/FraudFacts?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/FraudandIDTheftMaps/AllReportsbyState?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Refunds_15797958402020/RefundsbyCase?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/users',
+      'https://jsonplaceholder.typicode.com/posts'
+    ]
+  },
+  {
+    id: 16,
+    visualizations:[
+      'https://public.tableau.com/views/SpendAnalyticsDashboard_16667357420150/ExecutiveSummary?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SalesFunnelDashboard_16570254084520/SalesPipelineDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/InternationalReports/TopCountries?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+   {
+    id: 17,
+    visualizations:[
+     'https://public.tableau.com/views/AirlineSatisfactionDashboard/AirlinePassengerSatisfaction?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/AirlinePassengerSatisfaction_16440769065160/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 17,
+    visualizations:[
+     'https://public.tableau.com/views/AirlineSatisfactionDashboard/AirlinePassengerSatisfaction?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/AirlinePassengerSatisfaction_16440769065160/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 18,
+    visualizations:[
+      'https://public.tableau.com/views/SpendAnalyticsDashboard_16667357420150/ExecutiveSummary?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SalesFunnelDashboard_16570254084520/SalesPipelineDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/InternationalReports/TopCountries?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3JB67XB6Y?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/SuperstoreDashboard_16709573699130/SuperstoreDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/GovernmentImposter/Infographic?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+    ]
+  },
+  {
+    id: 19,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 20,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 21,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 22,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 23,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 24,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 25,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 26,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 27,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 28,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 29,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 30,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 31,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 32,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 33,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 34,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 35,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 36,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+  {
+    id: 37,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },{
+    id: 38,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },{
+    id: 39,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },{
+    id: 40,
+    visualizations:[
+      'https://public.tableau.com/shared/8BZM2M2XJ?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/VisualisedCricketScorecard/CricketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/HDWYHT6YW?:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/Customer-segmentation_16357944875660/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/views/TheBestBooksof2025AMeta-Analysis/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link',
+      'https://public.tableau.com/shared/3WM7GGGGM?:display_count=n&:origin=viz_share_link'
+    ],
+    agGridApis:[
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos',
+      'https://jsonplaceholder.typicode.com/todos'
+     ]
+  },
+];

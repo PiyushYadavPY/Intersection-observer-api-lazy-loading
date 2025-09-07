@@ -1,0 +1,18 @@
+.viz {
+  width: 100%;              /* always take full width of parent */
+  max-width: 100%;          /* prevent overflow */
+  height: 100vh;            /* fill viewport height (or keep 800px if preferred) */
+  margin: 0 auto;           /* center horizontally */
+  display: flex;
+  justify-content: center;  /* center iframe inside */
+  align-items: stretch;     /* make iframe fill vertically */
+  overflow: hidden;
+}
+
+.viz iframe {
+  width: 100% !important;   /* force iframe to respect container */
+  max-width: 100% !important;
+  height: 100% !important;  /* fill container height */
+  border: none;
+  display: block;
+}

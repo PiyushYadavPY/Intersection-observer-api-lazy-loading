@@ -1,0 +1,23 @@
+<div class="outer-container" *ngFor="let group of loadedGroups; let i = index">
+  <h3>{{ group.id }}</h3>
+
+  <!-- viz -->
+  <div
+    class="inner-container"
+    *ngFor="let viz of group.visualizations; let j = index"
+  >
+    <app-inner-one
+      [vizUrl]="viz"
+      [lazyLoadViz]="!(i === 0 && j < 2)"
+    ></app-inner-one>
+  </div>
+
+  <!-- ag grid -->
+  <div *ngIf="group.agGridApis?.length > 0" class="inner-container">
+    <app-inner-two [groupId]="group.id"></app-inner-two>
+  </div>
+</div>
+
+<div #scrollTrigger style="height: 1px"></div>
+
+<div *ngIf="isLoading" class="loading-spinner">Loading...</div>

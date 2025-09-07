@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'lazy-loading-17.0' title`, () => {
+  it(`should have the 'lazy-loading' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('lazy-loading-17.0');
+    expect(app.title).toEqual('lazy-loading');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, lazy-loading-17.0');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, lazy-loading');
   });
 });

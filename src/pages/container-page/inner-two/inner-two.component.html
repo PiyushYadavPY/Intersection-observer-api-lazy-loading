@@ -1,0 +1,14 @@
+<div #gridObserver>
+  <div *ngFor="let grid of gridDataList">
+    <ag-grid-angular
+      [rowData]="grid.rowData"
+      [columnDefs]="grid.colDefs"
+      [defaultColDef]="defaultColDef"
+      [pagination]="pagination"
+      [paginationPageSize]="paginationPageSize"
+      [paginationPageSizeSelector]="paginationPageSizeSelector"
+      class="ag-theme-quartz-dark"
+      style="height: 500px; margin-bottom: 15px"
+    ></ag-grid-angular>
+  </div>
+</div>
